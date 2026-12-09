@@ -54,7 +54,7 @@ tmp-id,40,Satellite data,040052,Indication of super-adiabatic and super-saturati
 tmp-id,40,Satellite data,040053,Number of iterations used for retrieval,Numeric,0,0,8,Numeric,0,3,,,Operational
 tmp-id,40,Satellite data,040054,Potential processing and inputs errors,Flag table,0,0,13,Flag table,0,4,,,Operational
 tmp-id,40,Satellite data,040055,Diagnostics on the retrieval,Flag table,0,0,21,Flag table,0,7,,,Operational
-tmp-id,40,Satellite data,040056,General retrieval quality,Code table ,0,0,3,Code table,0,1,,,Operational
+tmp-id,40,Satellite data,040056,General retrieval quality,Code table,0,0,3,Code table,0,1,,,Operational
 tmp-id,40,Satellite data,040057,IASI level 2 retrieval flags,Flag table,0,0,31,Flag table,0,10,,,Operational
 tmp-id,40,Satellite data,040058,Number of vectors describing the characterization matrices,Numeric,0,0,8,Numeric,0,3,,,Operational
 tmp-id,40,Satellite data,040059,Number of layers actually retrieved,Numeric,0,0,8,Numeric,0,3,,,Operational
@@ -67,7 +67,7 @@ tmp-id,40,Satellite data,040065,Main eigenvectors of the sensitivity matrix,Nume
 tmp-id,40,Satellite data,040066,Quality indicator for atmospheric water vapour,Numeric,1,0,8,Numeric,1,3,,,Operational
 tmp-id,40,Satellite data,040067,Quality indicator for atmospheric temperature,Numeric,1,0,8,Numeric,1,3,,,Operational
 tmp-id,40,Satellite data,040068,General retrieval quality flag for SO2,Code table,0,0,4,Code table,0,2,,,Operational
-tmp-id,40,Satellite data,040069,PWLR estimated retrieval error for surface air temperature,K,4,-1000000,21,K,4,7,(see Note),114,Operational
+tmp-id,40,Satellite data,040069,PWLR estimated retrieval error for surface air temperature,K,4,-1000000,21,K,4,7,(see Note),B114,Operational
 tmp-id,40,Satellite data,040070,PWLR estimated retrieval error of surface dewpoint,K,4,-1000000,21,K,4,7,,,Operational
 tmp-id,40,Satellite data,040071,Retrieval error covariance matrix for ozone in principal component domain,Numeric,4,-1000000,21,Numeric,4,7,,,Operational
 tmp-id,40,Satellite data,040072,PWLR estimated retrieval quality indicator of atmospheric ozone,Numeric,1,0,8,Numeric,1,3,,,Operational

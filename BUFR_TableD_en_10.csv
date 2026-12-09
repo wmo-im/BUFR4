@@ -503,18 +503,18 @@ tmp-id,10,Vertical sounding sequences (satellite data),310026,(Satellite radio o
 tmp-id,10,Vertical sounding sequences (satellite data),310026,(Satellite radio occultation data),,201000,Change data width,Cancel,,,Operational
 tmp-id,10,Vertical sounding sequences (satellite data),310026,(Satellite radio occultation data),,008023,First-order statistics,Set to missing,,,Operational
 tmp-id,10,Vertical sounding sequences (satellite data),310026,(Satellite radio occultation data),,033007,Per cent confidence,Surface data,,,Operational
-tmp-id,10,Vertical sounding sequences (satellite data),310027,(All sky radiance product main sequence),,301071,Satellite identifier/Generating resolution,Product information,(see Note 1),3,Deprecated
-tmp-id,10,Vertical sounding sequences (satellite data),310027,(All sky radiance product main sequence),,301011,"Year, month, day",,(see Note 1),3,Deprecated
-tmp-id,10,Vertical sounding sequences (satellite data),310027,(All sky radiance product main sequence),,301013,"Hour, minute, second",,(see Note 1),3,Deprecated
-tmp-id,10,Vertical sounding sequences (satellite data),310027,(All sky radiance product main sequence),,301021,Latitude/longitude (high accuracy),,(see Note 1),3,Deprecated
-tmp-id,10,Vertical sounding sequences (satellite data),310027,(All sky radiance product main sequence),,030021,Number of pixels per row,,(see Note 1),3,Deprecated
-tmp-id,10,Vertical sounding sequences (satellite data),310027,(All sky radiance product main sequence),,030022,Number of pixels per column,,(see Note 1),3,Deprecated
-tmp-id,10,Vertical sounding sequences (satellite data),310027,(All sky radiance product main sequence),,010002,Height,Orbit height,(see Note 1),3,Deprecated
-tmp-id,10,Vertical sounding sequences (satellite data),310027,(All sky radiance product main sequence),,304036,Cloud coverage,,(see Note 1),3,Deprecated
-tmp-id,10,Vertical sounding sequences (satellite data),310027,(All sky radiance product main sequence),,002152,Satellite instrument used in data processing,,(see Note 1),3,Deprecated
-tmp-id,10,Vertical sounding sequences (satellite data),310027,(All sky radiance product main sequence),,002167,Radiance computational method,,(see Note 1),3,Deprecated
-tmp-id,10,Vertical sounding sequences (satellite data),310027,(All sky radiance product main sequence),,101011,Replicate 1 descriptor 11 times,,(see Note 1),3,Deprecated
-tmp-id,10,Vertical sounding sequences (satellite data),310027,(All sky radiance product main sequence),,304035,All sky radiance data,,(see Note 1),3,Deprecated
+tmp-id,10,Vertical sounding sequences (satellite data),310027,(All sky radiance product main sequence),,301071,Satellite identifier/Generating resolution,Product information,(see Note 1),D3,Deprecated
+tmp-id,10,Vertical sounding sequences (satellite data),310027,(All sky radiance product main sequence),,301011,"Year, month, day",,,,Deprecated
+tmp-id,10,Vertical sounding sequences (satellite data),310027,(All sky radiance product main sequence),,301013,"Hour, minute, second",,,,Deprecated
+tmp-id,10,Vertical sounding sequences (satellite data),310027,(All sky radiance product main sequence),,301021,Latitude/longitude (high accuracy),,,,Deprecated
+tmp-id,10,Vertical sounding sequences (satellite data),310027,(All sky radiance product main sequence),,030021,Number of pixels per row,,,,Deprecated
+tmp-id,10,Vertical sounding sequences (satellite data),310027,(All sky radiance product main sequence),,030022,Number of pixels per column,,,,Deprecated
+tmp-id,10,Vertical sounding sequences (satellite data),310027,(All sky radiance product main sequence),,010002,Height,Orbit height,,,Deprecated
+tmp-id,10,Vertical sounding sequences (satellite data),310027,(All sky radiance product main sequence),,304036,Cloud coverage,,,,Deprecated
+tmp-id,10,Vertical sounding sequences (satellite data),310027,(All sky radiance product main sequence),,002152,Satellite instrument used in data processing,,,,Deprecated
+tmp-id,10,Vertical sounding sequences (satellite data),310027,(All sky radiance product main sequence),,002167,Radiance computational method,,,,Deprecated
+tmp-id,10,Vertical sounding sequences (satellite data),310027,(All sky radiance product main sequence),,101011,Replicate 1 descriptor 11 times,,,,Deprecated
+tmp-id,10,Vertical sounding sequences (satellite data),310027,(All sky radiance product main sequence),,304035,All sky radiance data,,,,Deprecated
 tmp-id,10,Vertical sounding sequences (satellite data),310028,(All sky radiance product main sequence),,301071,Satellite identifier/Generating resolution,Product information,,,Operational
 tmp-id,10,Vertical sounding sequences (satellite data),310028,(All sky radiance product main sequence),,301011,"Year, month, day",,,,Operational
 tmp-id,10,Vertical sounding sequences (satellite data),310028,(All sky radiance product main sequence),,301013,"Hour, minute, second",,,,Operational
@@ -908,7 +908,7 @@ tmp-id,10,Vertical sounding sequences (satellite data),310066,(OMPS (Ozone mappi
 tmp-id,10,Vertical sounding sequences (satellite data),310066,(OMPS (Ozone mapping and profiler suite) total column data),,207002,"Increase scale, reference value and data width",,,,Operational
 tmp-id,10,Vertical sounding sequences (satellite data),310066,(OMPS (Ozone mapping and profiler suite) total column data),,015001,Total ozone,First guess total column ozone,,,Operational
 tmp-id,10,Vertical sounding sequences (satellite data),310066,(OMPS (Ozone mapping and profiler suite) total column data),,207000,"Increase scale, reference value and data width",Cancel,,,Operational
-tmp-id,10,Vertical sounding sequences (satellite data),310067,(Satellite-derived winds),Processing information,001033,Identification of originating/generating centre,,(see Note 2),28,Operational
+tmp-id,10,Vertical sounding sequences (satellite data),310067,(Satellite-derived winds),Processing information,001033,Identification of originating/generating centre,,(see Note 2),D28,Operational
 tmp-id,10,Vertical sounding sequences (satellite data),310067,(Satellite-derived winds),Processing information,001034,Identification of originating/generating sub-centre,,,,Operational
 tmp-id,10,Vertical sounding sequences (satellite data),310067,(Satellite-derived winds),Processing information,025061,Software identification and version number,,,,Operational
 tmp-id,10,Vertical sounding sequences (satellite data),310067,(Satellite-derived winds),Processing information,025062,Database identification,,,,Operational
@@ -918,7 +918,7 @@ tmp-id,10,Vertical sounding sequences (satellite data),310067,(Satellite-derived
 tmp-id,10,Vertical sounding sequences (satellite data),310067,(Satellite-derived winds),Satellite/instrument identification,201138,Change data width,,,,Operational
 tmp-id,10,Vertical sounding sequences (satellite data),310067,(Satellite-derived winds),Satellite/instrument identification,002026,Cross-track resolution,,,,Operational
 tmp-id,10,Vertical sounding sequences (satellite data),310067,(Satellite-derived winds),Satellite/instrument identification,002027,Along-track resolution,,,,Operational
-tmp-id,10,Vertical sounding sequences (satellite data),310067,(Satellite-derived winds),Satellite/instrument identification,201000,Cancel change data width,,,,Operational
+tmp-id,10,Vertical sounding sequences (satellite data),310067,(Satellite-derived winds),Satellite/instrument identification,201000,Change data width,Cancel,,,Operational
 tmp-id,10,Vertical sounding sequences (satellite data),310067,(Satellite-derived winds),Methods,002028,Segment size at nadir in x-direction,Target box size,,,Operational
 tmp-id,10,Vertical sounding sequences (satellite data),310067,(Satellite-derived winds),Methods,002029,Segment size at nadir in y-direction,Target box size,,,Operational
 tmp-id,10,Vertical sounding sequences (satellite data),310067,(Satellite-derived winds),Methods,002161,Wind processing method,,,,Operational
@@ -1235,7 +1235,7 @@ tmp-id,10,Vertical sounding sequences (satellite data),310078,(Satellite soundin
 tmp-id,10,Vertical sounding sequences (satellite data),310078,(Satellite sounding data),,001033,Identification of originating/generating centre,,,,Operational
 tmp-id,10,Vertical sounding sequences (satellite data),310078,(Satellite sounding data),,001034,Identification of originating/generating sub-centre,,,,Operational
 tmp-id,10,Vertical sounding sequences (satellite data),310078,(Satellite sounding data),,301011,"Year, month, day",,,,Operational
-tmp-id,10,Vertical sounding sequences (satellite data),310078,(Satellite sounding data),,301013,"Hour, minute, second ",,,,Operational
+tmp-id,10,Vertical sounding sequences (satellite data),310078,(Satellite sounding data),,301013,"Hour, minute, second",,,,Operational
 tmp-id,10,Vertical sounding sequences (satellite data),310078,(Satellite sounding data),,005040,Orbit number,,,,Operational
 tmp-id,10,Vertical sounding sequences (satellite data),310078,(Satellite sounding data),,201132,Change data width,,,,Operational
 tmp-id,10,Vertical sounding sequences (satellite data),310078,(Satellite sounding data),,005041,Scan line number,,,,Operational
@@ -2349,8 +2349,8 @@ tmp-id,10,Vertical sounding sequences (satellite data),310191,(FY-4 Geostationar
 tmp-id,10,Vertical sounding sequences (satellite data),310191,(FY-4 Geostationary Interferometric Infrared Sounder (GIIRS)),,002165,Radiance type flags,,,,Operational
 tmp-id,10,Vertical sounding sequences (satellite data),310191,(FY-4 Geostationary Interferometric Infrared Sounder (GIIRS)),,108002,Replicate 8 descriptors 2 times,,,,Operational
 tmp-id,10,Vertical sounding sequences (satellite data),310191,(FY-4 Geostationary Interferometric Infrared Sounder (GIIRS)),,008076,Type of band,,,,Operational
-tmp-id,10,Vertical sounding sequences (satellite data),310191,(FY-4 Geostationary Interferometric Infrared Sounder (GIIRS)),,006029,Wave number, Start of range,,,Operational
-tmp-id,10,Vertical sounding sequences (satellite data),310191,(FY-4 Geostationary Interferometric Infrared Sounder (GIIRS)),,006029,Wave number, End of range,,,Operational
+tmp-id,10,Vertical sounding sequences (satellite data),310191,(FY-4 Geostationary Interferometric Infrared Sounder (GIIRS)),,006029,Wave number,Start of range,,,Operational
+tmp-id,10,Vertical sounding sequences (satellite data),310191,(FY-4 Geostationary Interferometric Infrared Sounder (GIIRS)),,006029,Wave number,End of range,,,Operational
 tmp-id,10,Vertical sounding sequences (satellite data),310191,(FY-4 Geostationary Interferometric Infrared Sounder (GIIRS)),,025140,Start channel,,,,Operational
 tmp-id,10,Vertical sounding sequences (satellite data),310191,(FY-4 Geostationary Interferometric Infrared Sounder (GIIRS)),,025141,End channel,,,,Operational
 tmp-id,10,Vertical sounding sequences (satellite data),310191,(FY-4 Geostationary Interferometric Infrared Sounder (GIIRS)),,033076,Calibration quality flags,,,,Operational
