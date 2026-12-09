@@ -98,7 +98,7 @@ tmp-id,025031,NWP-generated vertical profile thinning method,0,Reserved,,,,,Oper
 tmp-id,025031,NWP-generated vertical profile thinning method,1,No thinning applied (all native model levels are included from base to top of pseudo-sounding),,,,,Operational
 tmp-id,025031,NWP-generated vertical profile thinning method,2,Native model levels are present only if they are significant levels as per regulations B/C 25 for conventional TEMP soundings,,,,,Operational
 tmp-id,025031,NWP-generated vertical profile thinning method,3,A predefined subset of native model levels is present,,,,,Operational
-tmp-id,025031,NWP-generated vertical profile thinning method,4,No native model levels are present.  All profile levels are interpolated to a predefined set of pressure coordinate levels,,,,,Operational
+tmp-id,025031,NWP-generated vertical profile thinning method,4,No native model levels are present. All profile levels are interpolated to a predefined set of pressure coordinate levels,,,,,Operational
 tmp-id,025031,NWP-generated vertical profile thinning method,5-6,Reserved,,,,,Operational
 tmp-id,025031,NWP-generated vertical profile thinning method,7,Missing value,,,,,Operational
 tmp-id,025032,Wind profiler mode information,0,Reserved,,,,,Operational
@@ -192,7 +192,7 @@ tmp-id,025090,Orbit state flag,5,(Preliminary/precise) orbit is interpolated ove
 tmp-id,025090,Orbit state flag,6,(Preliminary/precise) orbit is extrapolated for a duration less than 1 day,,,,,Operational
 tmp-id,025090,Orbit state flag,7,(Preliminary/precise) orbit is extrapolated for a duration that ranges from 1 day to 2 days,,,,,Operational
 tmp-id,025090,Orbit state flag,8,"(Preliminary/precise) orbit is extrapolated for a duration larger than 2 days, or that the orbit is extrapolated just after a manoeuvre",,,,,Operational
-tmp-id,025090,Orbit state flag,9,DORIS DIODE navigator orbit,,,(see Note),37,Operational
+tmp-id,025090,Orbit state flag,9,DORIS DIODE navigator orbit,,,(see Note),CF37,Operational
 tmp-id,025090,Orbit state flag,10-14,Reserved,,,,,Operational
 tmp-id,025090,Orbit state flag,15,Missing value,,,,,Operational
 tmp-id,025093,RASS computation correction,1,No correction,,,,,Operational
@@ -203,7 +203,7 @@ tmp-id,025093,RASS computation correction,All 8,Missing value,,,,,Operational
 tmp-id,025095,Altimeter state flag,1,"Altimeter operating (0 if nominal, 1 if backup)",,,,,Operational
 tmp-id,025095,Altimeter state flag,All 2,Missing value,,,,,Operational
 tmp-id,025096,Radiometer state flag,1,"Mode indicator (0 if mode 2, 1 if mode 1)",,,,,Operational
-tmp-id,025096,Radiometer state flag,2,"Mode 1 calibration sequence indicator (0 if normal data taking either mode 1 or 2, 1 if mode 1 calibration sequence)  Bits 3 and 4 indicate active 23.8 GHz channel(s):",,,,,Operational
+tmp-id,025096,Radiometer state flag,2,"Mode 1 calibration sequence indicator (0 if normal data taking either mode 1 or 2, 1 if mode 1 calibration sequence) Bits 3 and 4 indicate active 23.8 GHz channel(s):",,,,,Operational
 tmp-id,025096,Radiometer state flag,3,"Channel 2 (0 if on, 1 if off)",,,,,Operational
 tmp-id,025096,Radiometer state flag,4,"Channel 3 (0 if on, 1 if off)",,,,,Operational
 tmp-id,025096,Radiometer state flag,All 5,Missing value,,,,,Operational
@@ -314,7 +314,7 @@ tmp-id,025187,Confidence flag,0,Valid,,,,,Operational
 tmp-id,025187,Confidence flag,1,Invalid,,,,,Operational
 tmp-id,025187,Confidence flag,2-14,Reserved,,,,,Operational
 tmp-id,025187,Confidence flag,15,Missing value,,,,,Operational
-tmp-id,025188,Method for reducing pressure to sea level,0,Pressure adjusted to mean sea level following WMO-No. 8 for low level (< 50 m) stations,,,(see Note),44,Operational
+tmp-id,025188,Method for reducing pressure to sea level,0,Pressure adjusted to mean sea level following WMO-No. 8 for low level (< 50 m) stations,,,(see Note),CF44,Operational
 tmp-id,025188,Method for reducing pressure to sea level,1,Pressure adjusted to mean sea level following WMO-No. 8 for stations below 750 m,,,,,Operational
 tmp-id,025188,Method for reducing pressure to sea level,2,Pressure adjusted to sea level following national practice,,,,,Operational
 tmp-id,025188,Method for reducing pressure to sea level,3,Pressure adjusted to local water level following national practice,,,,,Operational
@@ -327,9 +327,9 @@ tmp-id,025190,Altimeter echo processing mode,2,LRM and SAR (interleaved),,,,,Ope
 tmp-id,025190,Altimeter echo processing mode,3,Reserved,,,,,Operational
 tmp-id,025190,Altimeter echo processing mode,4,Pseudo-LRM (PLRM),,,,,Operational
 tmp-id,025190,Altimeter echo processing mode,5,SAR interferometric mode (SARIN),,,,,Operational
-tmp-id,025190,Altimeter echo processing mode,6-254,Reserved ,,,,,Operational
+tmp-id,025190,Altimeter echo processing mode,6-254,Reserved,,,,,Operational
 tmp-id,025190,Altimeter echo processing mode,255,Missing value,,,,,Operational
-tmp-id,025191,Altimeter tracking mode,0,Open  loop ,,,,,Operational
+tmp-id,025191,Altimeter tracking mode,0,Open loop,,,,,Operational
 tmp-id,025191,Altimeter tracking mode,1,Closed loop,,,,,Operational
 tmp-id,025191,Altimeter tracking mode,2,Open loop fixed gain,,,,,Operational
 tmp-id,025191,Altimeter tracking mode,3-254,Reserved,,,,,Operational

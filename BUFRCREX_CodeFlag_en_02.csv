@@ -159,9 +159,9 @@ tmp-id,002021,Satellite instrument data used in processing,8,ATSR (along-track s
 tmp-id,002021,Satellite instrument data used in processing,All 9,Missing value,,,,,Operational
 tmp-id,002022,Satellite data-processing technique used,1,Processing technique not defined,,,,,Operational
 tmp-id,002022,Satellite data-processing technique used,2,Automated statistical regression,,,,,Operational
-tmp-id,002022,Satellite data-processing technique used,3,Clear path,,,(see Note 2),28,Operational
-tmp-id,002022,Satellite data-processing technique used,4,Partly cloudy path,,,(see Note 3),62,Operational
-tmp-id,002022,Satellite data-processing technique used,5,Cloudy path,,,(see Note 4),30,Operational
+tmp-id,002022,Satellite data-processing technique used,3,Clear path,,,(see Note 2),CF28,Operational
+tmp-id,002022,Satellite data-processing technique used,4,Partly cloudy path,,,(see Note 3),CF62,Operational
+tmp-id,002022,Satellite data-processing technique used,5,Cloudy path,,,(see Note 4),CF30,Operational
 tmp-id,002022,Satellite data-processing technique used,6-7,Reserved,,,,,Operational
 tmp-id,002022,Satellite data-processing technique used,All 8,Missing value,,,,,Operational
 tmp-id,002023,Satellite-derived wind computation method,0,Reserved,,,,,Operational
@@ -197,18 +197,18 @@ tmp-id,002025,Satellite channel(s) used in computation,12,MSU,,,,,Operational
 tmp-id,002025,Satellite channel(s) used in computation,13-14,Reserved,,,,,Operational
 tmp-id,002025,Satellite channel(s) used in computation,,"Group 4 - Mean temperature for the layers: surface to 850 hPa, 850 to 700 hPa, 700 to 500 hPa, 500 to 400 hPa, 400 to 300 hPa, 300 to 200 hPa, and 200 to 100 hPa",,,,,Operational
 tmp-id,002025,Satellite channel(s) used in computation,15,HIRS,,,,,Operational
-tmp-id,002025,Satellite channel(s) used in computation,16,HIRS*,,,(see Note 2),47,Operational
+tmp-id,002025,Satellite channel(s) used in computation,16,HIRS*,,,(see Note 2),CF47,Operational
 tmp-id,002025,Satellite channel(s) used in computation,17,MSU,,,,,Operational
 tmp-id,002025,Satellite channel(s) used in computation,18,SKINTK (ocean only),,,,,Operational
 tmp-id,002025,Satellite channel(s) used in computation,19-20,Reserved,,,,,Operational
 tmp-id,002025,Satellite channel(s) used in computation,,"Group 5 - Channel combinations used to obtain mean temperatures for the layers 100 to 70 hPa, 70 to 50 hPa, 50 to 30 hPa, 30 to 10 hPa, 10 to 5 hPa, 5 to 2 hPa, 2 to 1 hPa, 1 to 0.4 hPa",,,,,Operational
-tmp-id,002025,Satellite channel(s) used in computation,21,HIRS,,,(see Note 2),47,Operational
+tmp-id,002025,Satellite channel(s) used in computation,21,HIRS,,,(see Note 2),CF47,Operational
 tmp-id,002025,Satellite channel(s) used in computation,22,SSU,,,,,Operational
 tmp-id,002025,Satellite channel(s) used in computation,23,"MSU (3, 4)",,,,,Operational
 tmp-id,002025,Satellite channel(s) used in computation,24,Reserved,,,,,Operational
 tmp-id,002025,Satellite channel(s) used in computation,All 25,Missing value,,,,,Operational
 tmp-id,002030,Method of current measurement,0,Reserved,,,,,Operational
-tmp-id,002030,Method of current measurement,1,ADCP (Acoustic Doppler Current Profiler),,,(see Note),91,Operational
+tmp-id,002030,Method of current measurement,1,ADCP (Acoustic Doppler Current Profiler),,,(see Note),CF91,Operational
 tmp-id,002030,Method of current measurement,2,GEK (Geomagnetic ElectroKinetograph),,,,,Operational
 tmp-id,002030,Method of current measurement,3,Ship's set and drift determined by fixes 3-6 hours apart,,,,,Operational
 tmp-id,002030,Method of current measurement,4,Ship's set and drift determined by fixes more than 6 hours but less than 12 hours apart,,,,,Operational
@@ -357,8 +357,8 @@ tmp-id,002048,Satellite sensor indicator,14,Reserved,,,,,Operational
 tmp-id,002048,Satellite sensor indicator,15,Missing value,,,,,Operational
 tmp-id,002049,Geostationary satellite data-processing technique used,1,Processing technique not defined,,,,,Operational
 tmp-id,002049,Geostationary satellite data-processing technique used,2,Simultaneous physical retrieval,,,,,Operational
-tmp-id,002049,Geostationary satellite data-processing technique used,3,Clear sounding,,,(see Note 1),29,Operational
-tmp-id,002049,Geostationary satellite data-processing technique used,4,Cloudy sounding,,,(see Note 2),31,Operational
+tmp-id,002049,Geostationary satellite data-processing technique used,3,Clear sounding,,,(see Note 1),CF29,Operational
+tmp-id,002049,Geostationary satellite data-processing technique used,4,Cloudy sounding,,,(see Note 2),CF31,Operational
 tmp-id,002049,Geostationary satellite data-processing technique used,5-7,Reserved for future use,,,,,Operational
 tmp-id,002049,Geostationary satellite data-processing technique used,All 8,Missing value,,,,,Operational
 tmp-id,002050,Geostationary sounder satellite channels used,1,1,14.71,,,,Operational
@@ -465,7 +465,7 @@ tmp-id,002062,Type of aircraft data relay system,5,ACARS (ASDAR also available a
 tmp-id,002062,Type of aircraft data relay system,6-14,Reserved,,,,,Operational
 tmp-id,002062,Type of aircraft data relay system,15,Missing value,,,,,Operational
 tmp-id,002064,Aircraft roll angle quality,0,Good,,,,,Operational
-tmp-id,002064,Aircraft roll angle quality,1,Bad,,,(see Note),20,Operational
+tmp-id,002064,Aircraft roll angle quality,1,Bad,,,(see Note),CF20,Operational
 tmp-id,002064,Aircraft roll angle quality,2,Reserved,,,,,Operational
 tmp-id,002064,Aircraft roll angle quality,3,Missing value,,,,,Operational
 tmp-id,002066,Radiosonde ground receiving system,0,InterMet IMS 2000,,,,,Operational
@@ -663,8 +663,8 @@ tmp-id,002143,Ozone instrument type,19,ECC sonde,,,,,Operational
 tmp-id,002143,Ozone instrument type,20-126,Reserved,,,,,Operational
 tmp-id,002143,Ozone instrument type,127,Missing value,,,,,Operational
 tmp-id,002144,Light source type for Brewer spectrophotometer,0,Direct sun,,,,,Operational
-tmp-id,002144,Light source type for Brewer spectrophotometer,1,"Direct sun, attenuator #1",,,(see Note),38,Operational
-tmp-id,002144,Light source type for Brewer spectrophotometer,2,"Direct sun, attenuator #2",,,(see Note),38,Operational
+tmp-id,002144,Light source type for Brewer spectrophotometer,1,"Direct sun, attenuator #1",,,(see Note),CF38,Operational
+tmp-id,002144,Light source type for Brewer spectrophotometer,2,"Direct sun, attenuator #2",,,(see Note),CF38,Operational
 tmp-id,002144,Light source type for Brewer spectrophotometer,3,Focused moon,,,,,Operational
 tmp-id,002144,Light source type for Brewer spectrophotometer,4,Focused sun,,,,,Operational
 tmp-id,002144,Light source type for Brewer spectrophotometer,5,Focused sun corrected with adjacent sky measurements,,,,,Operational
@@ -696,9 +696,9 @@ tmp-id,002146,Source conditions for Dobson instruments,15,Missing value,,,,,Oper
 tmp-id,002147,Method of transmission to collection centre,0,Reserved,,,,,Operational
 tmp-id,002147,Method of transmission to collection centre,1,Direct leased circuit,,,,,Operational
 tmp-id,002147,Method of transmission to collection centre,2,Dialled up connection,,,,,Operational
-tmp-id,002147,Method of transmission to collection centre,3,Internet ISP ,,,,,Operational
+tmp-id,002147,Method of transmission to collection centre,3,Internet ISP,,,,,Operational
 tmp-id,002147,Method of transmission to collection centre,4,"DCP via satellite (MTSAT, METEOSAT, etc.)",,,,,Operational
-tmp-id,002147,Method of transmission to collection centre,5,VSAT ,,,,,Operational
+tmp-id,002147,Method of transmission to collection centre,5,VSAT,,,,,Operational
 tmp-id,002147,Method of transmission to collection centre,6,"GAN, BGAN",,,,,Operational
 tmp-id,002147,Method of transmission to collection centre,7,Thiss terminal,,,,,Operational
 tmp-id,002147,Method of transmission to collection centre,8,Iridium satellites,,,,,Operational

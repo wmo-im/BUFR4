@@ -169,7 +169,7 @@ tmp-id,033032,Channel quality flags for ATOVS,7,Quality for this scan is reduced
 tmp-id,033032,Channel quality flags for ATOVS,8-23,Reserved (bits set to zero),,,,,Operational
 tmp-id,033032,Channel quality flags for ATOVS,All 24,Missing value,,,,,Operational
 tmp-id,033033,Field of view quality flags for ATOVS,1,Set if secondary calibration used,,,,,Operational
-tmp-id,033033,Field of view quality flags for ATOVS,2-21,Bit n set to 1 if brightness temperature in channel n-1 is physically unreasonable or has not been calculated due to calibration problems,,,(see Note 2),26,Operational
+tmp-id,033033,Field of view quality flags for ATOVS,2-21,Bit n set to 1 if brightness temperature in channel n-1 is physically unreasonable or has not been calculated due to calibration problems,,,(see Note 2),CF26,Operational
 tmp-id,033033,Field of view quality flags for ATOVS,22,Set if all the channels are missing,,,,,Operational
 tmp-id,033033,Field of view quality flags for ATOVS,23,Suspect,,,,,Operational
 tmp-id,033033,Field of view quality flags for ATOVS,All 24,Missing value,,,,,Operational
@@ -238,8 +238,8 @@ tmp-id,033042,Type of limit represented by following value,2,Exclusive upper lim
 tmp-id,033042,Type of limit represented by following value,3,Inclusive upper limit (=<),,,,,Operational
 tmp-id,033042,Type of limit represented by following value,4-6,Reserved,,,,,Operational
 tmp-id,033042,Type of limit represented by following value,7,Missing value,,,,,Operational
-tmp-id,033043,AST confidence,1,Sea MDS.  Nadir only SST retrieval used 3.7 micron channel.  Land MDS reserved,,,,,Operational
-tmp-id,033043,AST confidence,2,Sea MDS.  Dual view SST retrieval used 3.7 micron channel.  Land MDS reserved,,,,,Operational
+tmp-id,033043,AST confidence,1,Sea MDS. Nadir only SST retrieval used 3.7 micron channel. Land MDS reserved,,,,,Operational
+tmp-id,033043,AST confidence,2,Sea MDS. Dual view SST retrieval used 3.7 micron channel. Land MDS reserved,,,,,Operational
 tmp-id,033043,AST confidence,3,Nadir view contains day time data,,,,,Operational
 tmp-id,033043,AST confidence,4,Forward view contains day time data,,,,,Operational
 tmp-id,033043,AST confidence,5-7,Reserved,,,,,Operational
@@ -264,7 +264,7 @@ tmp-id,033047,Measurement confidence data,2,Anomaly in on-board data handling (O
 tmp-id,033047,Measurement confidence data,3,Anomaly in ultra stable oscillator processing (USOP) value detected,,,,,Operational
 tmp-id,033047,Measurement confidence data,4,Errors detected by on-board computer,,,,,Operational
 tmp-id,033047,Measurement confidence data,5,Automatic gain control (AGC) out of range,,,,,Operational
-tmp-id,033047,Measurement confidence data,6,Reception (Rx) delay fault.  Rx distance out of range,,,,,Operational
+tmp-id,033047,Measurement confidence data,6,Reception (Rx) delay fault. Rx distance out of range,,,,,Operational
 tmp-id,033047,Measurement confidence data,7,Wave form samples fault identifier. Error,,,,,Operational
 tmp-id,033047,Measurement confidence data,8,S band anomaly/error detected,,,,,Operational
 tmp-id,033047,Measurement confidence data,9-11,Reserved,,,,,Operational
@@ -307,7 +307,7 @@ tmp-id,033050,Global GTSPP quality flag,8,Interpolated value,,,,,Operational
 tmp-id,033050,Global GTSPP quality flag,9,Good for operational use; Caution; check literature for other uses,,,,,Operational
 tmp-id,033050,Global GTSPP quality flag,10-14,Reserved,,,,,Operational
 tmp-id,033050,Global GTSPP quality flag,15,Missing value,,,,,Operational
-tmp-id,033052,S band ocean retracking quality,1-20,"First 20 least significant bits correspond to the 20 values (one per data block containing: 0 = valid measurement, 1 = invalid).  Bit 1 applies to the 20th data block",,,,,Operational
+tmp-id,033052,S band ocean retracking quality,1-20,"First 20 least significant bits correspond to the 20 values (one per data block containing: 0 = valid measurement, 1 = invalid). Bit 1 applies to the 20th data block",,,,,Operational
 tmp-id,033052,S band ocean retracking quality,All 21,Missing value,,,,,Operational
 tmp-id,033053,Ku band ocean retracking quality,1-20,"First 20 least significant bits correspond to the 20 values (one per data block containing: 0 = valid measurement, 1=invalid). Bit 1 applies to the 20th data block",,,,,Operational
 tmp-id,033053,Ku band ocean retracking quality,All 21,Missing value,,,,,Operational
@@ -454,26 +454,26 @@ tmp-id,033072,Ozone error,17-30,Reserved,,,,,Operational
 tmp-id,033072,Ozone error,31,Missing value,,,,,Operational
 tmp-id,033075,Scan-level quality flags,1,"Gap in raw data record (RDR) data detected (i.e., missing scan(s) preceding the current scan)",,,,,Operational
 tmp-id,033075,Scan-level quality flags,2,"Recorded time is not in sequence (i.e., the scan start time is out of sequence)",,,,,Operational
-tmp-id,033075,Scan-level quality flags,3,Lambda monitored calculation cannot be updated,,,(see Note 1),72,Operational
-tmp-id,033075,Scan-level quality flags,4,"The measured temperatures of any instrument components (e.g., beam-splitter, scan mirror, scan baffle) are outside the allowable ranges",,,(see Note 2),83,Operational
+tmp-id,033075,Scan-level quality flags,3,Lambda monitored calculation cannot be updated,,,(see Note 1),CF72,Operational
+tmp-id,033075,Scan-level quality flags,4,"The measured temperatures of any instrument components (e.g., beam-splitter, scan mirror, scan baffle) are outside the allowable ranges",,,(see Note 2),CF83,Operational
 tmp-id,033075,Scan-level quality flags,5,At least one of the monitored instrument temperatures has drifted more than a specified tolerance value,,,,,Operational
 tmp-id,033075,Scan-level quality flags,6-12,Reserved,,,,,Operational
 tmp-id,033075,Scan-level quality flags,All 13,Missing value,,,,,Operational
-tmp-id,033076,Calibration quality flags,1,Lunar intrusion on first deep space view,,,(see Note),71,Operational
-tmp-id,033076,Calibration quality flags,2,Lunar intrusion on second deep space view,,,(see Note),71,Operational
+tmp-id,033076,Calibration quality flags,1,Lunar intrusion on first deep space view,,,(see Note),CF71,Operational
+tmp-id,033076,Calibration quality flags,2,Lunar intrusion on second deep space view,,,(see Note),CF71,Operational
 tmp-id,033076,Calibration quality flags,3-8,Reserved,,,,,Operational
 tmp-id,033076,Calibration quality flags,All 9,Missing value,,,,,Operational
 tmp-id,033077,Field-of-view quality flags,1,Degraded SDR quality,,,,,Operational
-tmp-id,033077,Field-of-view quality flags,2,Invalid SDR quality,,,(see Note 1),68,Operational
+tmp-id,033077,Field-of-view quality flags,2,Invalid SDR quality,,,(see Note 1),CF68,Operational
 tmp-id,033077,Field-of-view quality flags,3,Invalid SDR geolocation information,,,,,Operational
 tmp-id,033077,Field-of-view quality flags,4,Degraded radiometric calibration,,,,,Operational
-tmp-id,033077,Field-of-view quality flags,5,Invalid radiometric calibration,,,(see Note 2),67,Operational
+tmp-id,033077,Field-of-view quality flags,5,Invalid radiometric calibration,,,(see Note 2),CF67,Operational
 tmp-id,033077,Field-of-view quality flags,6,Degraded spectral calibration,,,,,Operational
-tmp-id,033077,Field-of-view quality flags,7,Invalid spectral calibration,,,(see Note 3),73,Operational
-tmp-id,033077,Field-of-view quality flags,8,Fringe count error detected and corrected,,,(see Note 4),70,Operational
-tmp-id,033077,Field-of-view quality flags,9,Day/night indicator,,,(see Note 5),69,Operational
-tmp-id,033077,Field-of-view quality flags,10,Invalid RDR data,,,(see Note 6),87,Operational
-tmp-id,033077,Field-of-view quality flags,11,Significant fringe count error detected,,,(see Note 7),86,Operational
+tmp-id,033077,Field-of-view quality flags,7,Invalid spectral calibration,,,(see Note 3),CF73,Operational
+tmp-id,033077,Field-of-view quality flags,8,Fringe count error detected and corrected,,,(see Note 4),CF70,Operational
+tmp-id,033077,Field-of-view quality flags,9,Day/night indicator,,,(see Note 5),CF69,Operational
+tmp-id,033077,Field-of-view quality flags,10,Invalid RDR data,,,(see Note 6),CF87,Operational
+tmp-id,033077,Field-of-view quality flags,11,Significant fringe count error detected,,,(see Note 7),CF86,Operational
 tmp-id,033077,Field-of-view quality flags,12,Bit trim failed,,,,,Operational
 tmp-id,033077,Field-of-view quality flags,13-18,Reserved,,,,,Operational
 tmp-id,033077,Field-of-view quality flags,All 19,Missing value,,,,,Operational

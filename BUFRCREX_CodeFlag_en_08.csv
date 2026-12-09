@@ -191,13 +191,13 @@ tmp-id,008019,Qualifier for following centre identifier,7-14,Reserved,,,,,Operat
 tmp-id,008019,Qualifier for following centre identifier,15,Missing value,,,,,Operational
 tmp-id,008021,Time significance,0,Reserved,,,,,Operational
 tmp-id,008021,Time significance,1,Time series,,,,,Operational
-tmp-id,008021,Time significance,2,Time averaged,,,(see Note 1),4,Operational
+tmp-id,008021,Time significance,2,Time averaged,,,(see Note 1),CF4,Operational
 tmp-id,008021,Time significance,3,Accumulated,,,,,Operational
 tmp-id,008021,Time significance,4,Forecast,,,,,Operational
 tmp-id,008021,Time significance,5,Forecast time series,,,,,Operational
 tmp-id,008021,Time significance,6,Forecast time averaged,,,,,Operational
 tmp-id,008021,Time significance,7,Forecast accumulated,,,,,Operational
-tmp-id,008021,Time significance,8,Ensemble mean,,,(see Note 2),3,Operational
+tmp-id,008021,Time significance,8,Ensemble mean,,,(see Note 2),CF3,Operational
 tmp-id,008021,Time significance,9,Ensemble mean time series,,,,,Operational
 tmp-id,008021,Time significance,10,Ensemble mean time averaged,,,,,Operational
 tmp-id,008021,Time significance,11,Ensemble mean accumulated,,,,,Operational
@@ -249,7 +249,7 @@ tmp-id,008024,Difference statistics,7-10,Reserved,,,,,Operational
 tmp-id,008024,Difference statistics,11,Observed minus climatology (anomaly),,,,,Operational
 tmp-id,008024,Difference statistics,12,Observed minus analysed value,,,,,Operational
 tmp-id,008024,Difference statistics,13,Observed minus initialized analysed value,,,,,Operational
-tmp-id,008024,Difference statistics,14,Observed minus forecast value,,,(see Note 2),93,Operational
+tmp-id,008024,Difference statistics,14,Observed minus forecast value,,,(see Note 2),CF93,Operational
 tmp-id,008024,Difference statistics,15-20,Reserved,,,,,Operational
 tmp-id,008024,Difference statistics,21,Observed minus interpolated value,,,,,Operational
 tmp-id,008024,Difference statistics,22,Observed minus hydrostatically calculated value,,,,,Operational
@@ -277,13 +277,13 @@ tmp-id,008027,Type of sea-surface height anomaly measurement,2-254,Reserved,,,,,
 tmp-id,008027,Type of sea-surface height anomaly measurement,255,Missing value,,,,,Operational
 tmp-id,008028,Extended time significance,0,Reserved,,,,,Operational
 tmp-id,008028,Extended time significance,1,Time series,,,,,Operational
-tmp-id,008028,Extended time significance,2,Time averaged,,,(see Note 1),4,Operational
+tmp-id,008028,Extended time significance,2,Time averaged,,,(see Note 1),CF4,Operational
 tmp-id,008028,Extended time significance,3,Accumulated,,,,,Operational
 tmp-id,008028,Extended time significance,4,Forecast,,,,,Operational
 tmp-id,008028,Extended time significance,5,Forecast time series,,,,,Operational
 tmp-id,008028,Extended time significance,6,Forecast time averaged,,,,,Operational
 tmp-id,008028,Extended time significance,7,Forecast accumulated,,,,,Operational
-tmp-id,008028,Extended time significance,8,Ensemble mean,,,(see Note 2),3,Operational
+tmp-id,008028,Extended time significance,8,Ensemble mean,,,(see Note 2),CF3,Operational
 tmp-id,008028,Extended time significance,9,Ensemble mean time series,,,,,Operational
 tmp-id,008028,Extended time significance,10,Ensemble mean time averaged,,,,,Operational
 tmp-id,008028,Extended time significance,11,Ensemble mean accumulated,,,,,Operational
@@ -307,7 +307,7 @@ tmp-id,008028,Extended time significance,28,Start of scan,,,,,Operational
 tmp-id,008028,Extended time significance,29,End of scan or time of ending,,,,,Operational
 tmp-id,008028,Extended time significance,30,Time of occurrence,,,,,Operational
 tmp-id,008028,Extended time significance,31-39,Reserved,,,,,Operational
-tmp-id,008028,Extended time significance,40,Attribution date (in LMTZ),,,(see Note 4),103,Operational
+tmp-id,008028,Extended time significance,40,Attribution date (in LMTZ),,,(see Note 4),CF103,Operational
 tmp-id,008028,Extended time significance,41,Time period over which the daily measurement is made (in LMTZ),,,,,Operational
 tmp-id,008028,Extended time significance,42,Time at which the daily and instantaneous measurement is made (in LMTZ),,,,,Operational
 tmp-id,008028,Extended time significance,43-1022,Reserved,,,,,Operational
@@ -480,7 +480,7 @@ tmp-id,008042,Extended vertical sounding significance,12,Beginning of missing wi
 tmp-id,008042,Extended vertical sounding significance,13,End of missing wind data,,,,,Operational
 tmp-id,008042,Extended vertical sounding significance,14,Top of wind sounding,,,,,Operational
 tmp-id,008042,Extended vertical sounding significance,15,Level determined by regional decision,,,,,Operational
-tmp-id,008042,Extended vertical sounding significance,16,Freezing level,,,(see Note),41,Operational
+tmp-id,008042,Extended vertical sounding significance,16,Freezing level,,,(see Note),CF41,Operational
 tmp-id,008042,Extended vertical sounding significance,17,Pressure level originally indicated by height as the vertical coordinate,,,,,Operational
 tmp-id,008042,Extended vertical sounding significance,All 18,Missing value,,,,,Operational
 tmp-id,008043,Atmospheric chemical or physical constituent type,0,Ozone,O3,10028-15-6,,,Operational
@@ -514,25 +514,25 @@ tmp-id,008045,Character of particulate matter,3,Sea salt,,,,,Operational
 tmp-id,008045,Character of particulate matter,4-254,Reserved,,,,,Operational
 tmp-id,008045,Character of particulate matter,255,Missing value,,,,,Operational
 tmp-id,008046,Atmospheric chemical or physical constituent type,,,,,(See Common Code table C–14 in Part C/c.),,Operational
-tmp-id,008047,Aerosol mode ,0,Fine mode,,,,,Operational
-tmp-id,008047,Aerosol mode ,1,Coarse mode,,,,,Operational
-tmp-id,008047,Aerosol mode ,2,Total aerosol,,,,,Operational
-tmp-id,008047,Aerosol mode ,3-254,Reserved,,,,,Operational
-tmp-id,008047,Aerosol mode ,255,Missing value,,,,,Operational
-tmp-id,008048,Aerosol type ,0,Reserved,,,,,Operational
-tmp-id,008048,Aerosol type ,1,Coarse oceanic,,,,,Operational
-tmp-id,008048,Aerosol type ,2,Coarse continental clean,,,,,Operational
-tmp-id,008048,Aerosol type ,3,Coarse continental polluted,,,,,Operational
-tmp-id,008048,Aerosol type ,4,Coarse dust,,,,,Operational
-tmp-id,008048,Aerosol type ,5,Coarse smoke,,,,,Operational
-tmp-id,008048,Aerosol type ,6,Coarse volcanic,,,,,Operational
-tmp-id,008048,Aerosol type ,7,Fine mode continental,,,,,Operational
-tmp-id,008048,Aerosol type ,8,Fine mode oceanic,,,,,Operational
-tmp-id,008048,Aerosol type ,9,Fine mode smoke,,,,,Operational
-tmp-id,008048,Aerosol type ,10-14,Reserved,,,,,Operational
-tmp-id,008048,Aerosol type ,15,Undefined,,,,,Operational
-tmp-id,008048,Aerosol type ,16-254,Reserved,,,,,Operational
-tmp-id,008048,Aerosol type ,255,Missing value,,,,,Operational
+tmp-id,008047,Aerosol mode,0,Fine mode,,,,,Operational
+tmp-id,008047,Aerosol mode,1,Coarse mode,,,,,Operational
+tmp-id,008047,Aerosol mode,2,Total aerosol,,,,,Operational
+tmp-id,008047,Aerosol mode,3-254,Reserved,,,,,Operational
+tmp-id,008047,Aerosol mode,255,Missing value,,,,,Operational
+tmp-id,008048,Aerosol type,0,Reserved,,,,,Operational
+tmp-id,008048,Aerosol type,1,Coarse oceanic,,,,,Operational
+tmp-id,008048,Aerosol type,2,Coarse continental clean,,,,,Operational
+tmp-id,008048,Aerosol type,3,Coarse continental polluted,,,,,Operational
+tmp-id,008048,Aerosol type,4,Coarse dust,,,,,Operational
+tmp-id,008048,Aerosol type,5,Coarse smoke,,,,,Operational
+tmp-id,008048,Aerosol type,6,Coarse volcanic,,,,,Operational
+tmp-id,008048,Aerosol type,7,Fine mode continental,,,,,Operational
+tmp-id,008048,Aerosol type,8,Fine mode oceanic,,,,,Operational
+tmp-id,008048,Aerosol type,9,Fine mode smoke,,,,,Operational
+tmp-id,008048,Aerosol type,10-14,Reserved,,,,,Operational
+tmp-id,008048,Aerosol type,15,Undefined,,,,,Operational
+tmp-id,008048,Aerosol type,16-254,Reserved,,,,,Operational
+tmp-id,008048,Aerosol type,255,Missing value,,,,,Operational
 tmp-id,008050,Qualifier for number of missing values in calculation of statistic,0,Reserved,,,,,Operational
 tmp-id,008050,Qualifier for number of missing values in calculation of statistic,1,Pressure,,,,,Operational
 tmp-id,008050,Qualifier for number of missing values in calculation of statistic,2,Temperature,,,,,Operational
@@ -702,7 +702,7 @@ tmp-id,008081,Type of equipment,3,Observing platform,,,,,Operational
 tmp-id,008081,Type of equipment,4-62,Reserved,,,,,Operational
 tmp-id,008081,Type of equipment,63,Missing value,,,,,Operational
 tmp-id,008082,Modification of sensor height to another value,0,Sensor height is not modified,,,,,Operational
-tmp-id,008082,Modification of sensor height to another value,1,Sensor height is modified to standard level,,,(see Note),48,Operational
+tmp-id,008082,Modification of sensor height to another value,1,Sensor height is modified to standard level,,,(see Note),CF48,Operational
 tmp-id,008082,Modification of sensor height to another value,2-6,Reserved,,,,,Operational
 tmp-id,008082,Modification of sensor height to another value,7,Missing value,,,,,Operational
 tmp-id,008083,Nominal value indicator,1,Adjusted to or with respect to representative height of sensor above local ground (or deck of marine platform),,,,,Operational
@@ -758,7 +758,7 @@ tmp-id,008091,Coordinates significance,9,Coordinates of true scale,,,,,Operation
 tmp-id,008091,Coordinates significance,10-254,Reserved,,,,,Operational
 tmp-id,008091,Coordinates significance,255,Missing value,,,,,Operational
 tmp-id,008092,Measurement uncertainty expression,0,Standard uncertainty,,,,,Operational
-tmp-id,008092,Measurement uncertainty expression,1,Combined standard uncertainty,,,(see Note),102,Operational
+tmp-id,008092,Measurement uncertainty expression,1,Combined standard uncertainty,,,(see Note),CF102,Operational
 tmp-id,008092,Measurement uncertainty expression,2-30,Reserved,,,,,Operational
 tmp-id,008092,Measurement uncertainty expression,31,Missing value,,,,,Operational
 tmp-id,008093,Measurement uncertainty significance,0,Total uncertainty,,,,,Operational
@@ -766,11 +766,11 @@ tmp-id,008093,Measurement uncertainty significance,1,Systematic component of unc
 tmp-id,008093,Measurement uncertainty significance,2,Random component of uncertainty,,,,,Operational
 tmp-id,008093,Measurement uncertainty significance,3-30,Reserved,,,,,Operational
 tmp-id,008093,Measurement uncertainty significance,31,Missing value,,,,,Operational
-tmp-id,008094,Method used to calculate the average daily temperature,0,Average of maximum and minimum values: Tm = (Tx + Tn)/2,,,(see Note),97,Operational
+tmp-id,008094,Method used to calculate the average daily temperature,0,Average of maximum and minimum values: Tm = (Tx + Tn)/2,,,(see Note),CF97,Operational
 tmp-id,008094,Method used to calculate the average daily temperature,1,Average of the 8 observations taken every three hours,,,,,Operational
 tmp-id,008094,Method used to calculate the average daily temperature,2,Average of the 24 hourly observations,,,,,Operational
-tmp-id,008094,Method used to calculate the average daily temperature,3,Weighted average of 3 observations: Tm = (aT1 +bT2 + cT3),,,(see Note),97,Operational
-tmp-id,008094,Method used to calculate the average daily temperature,4,Weighted average of 3 observations and also maximum and minimum values: Tm= (aT1 +bT2 + cT3 +dTx + eTn),,,(see Note),97,Operational
+tmp-id,008094,Method used to calculate the average daily temperature,3,Weighted average of 3 observations: Tm = (aT1 +bT2 + cT3),,,(see Note),CF97,Operational
+tmp-id,008094,Method used to calculate the average daily temperature,4,Weighted average of 3 observations and also maximum and minimum values: Tm= (aT1 +bT2 + cT3 +dTx + eTn),,,(see Note),CF97,Operational
 tmp-id,008094,Method used to calculate the average daily temperature,5,Automatic weather station complete integration from minute data,,,,,Operational
 tmp-id,008094,Method used to calculate the average daily temperature,6,Average of the 4 observations taken every six hours,,,,,Operational
 tmp-id,008094,Method used to calculate the average daily temperature,7,Average of the 144 observations taken every 10 minutes,,,,,Operational
