@@ -11954,7 +11954,7 @@
     <ClassNo>13</ClassNo>
     <ClassName_en>Hydrographic and hydrological elements</ClassName_en>
     <FXY>013111</FXY>
-    <ElementName_en>Soil moisture</ElementName_en>
+    <ElementName_en>Soil moisture (gravimetric)</ElementName_en>
     <BUFR_Unit>g/kg</BUFR_Unit>
     <BUFR_Scale>0</BUFR_Scale>
     <BUFR_ReferenceValue>0</BUFR_ReferenceValue>
@@ -11976,6 +11976,17 @@
     <CREX_Unit>s</CREX_Unit>
     <CREX_Scale>0</CREX_Scale>
     <CREX_DataWidth_Char>5</CREX_DataWidth_Char>
+    <Status>Operational</Status>
+  </BUFRCREX_TableB_en>
+  <BUFRCREX_TableB_en>
+    <ClassNo>13</ClassNo>
+    <ClassName_en>Hydrographic and hydrological elements</ClassName_en>
+    <FXY>013113</FXY>
+    <ElementName_en>Soil moisture (volumetric)</ElementName_en>
+    <BUFR_Unit>m3 m-3</BUFR_Unit>
+    <BUFR_Scale>4</BUFR_Scale>
+    <BUFR_ReferenceValue>0</BUFR_ReferenceValue>
+    <BUFR_DataWidth_Bits>14</BUFR_DataWidth_Bits>
     <Status>Operational</Status>
   </BUFRCREX_TableB_en>
   <BUFRCREX_TableB_en>
